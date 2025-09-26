@@ -1,0 +1,2 @@
+D:\Demo and Practice Project\BitwardenEnvCredManager\BitwardenEnvCredManager.pdb
+D:\Demo and Practice Project\BitwardenEnvCredManager\BitwardenEnvCredManager.exe
